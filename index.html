@@ -278,6 +278,8 @@
       .featured .dl-steps strong, .featured p strong { color: #fff; }
       .dl-card .btn { margin-top: auto; align-self: flex-start; }
       .dl-note { font-size: 0.85rem; }
+      .apk-row { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+      button.btn { font: inherit; }
 
       /* ---------- Features ---------- */
       .feat-grid { display: grid; gap: 1rem; }
@@ -455,6 +457,10 @@
               Install on PhonePe Appstore
             </a>
             <p class="dl-note">Don’t have the store yet? The same page lets you download the PhonePe Appstore app first.</p>
+            <div class="apk-row">
+              <button type="button" class="btn btn-ghost" onclick="window.location.href='https://arthoo.vercel.app/artho-v2.apk'">Download v1 (No Ads)</button>
+              <button type="button" class="btn btn-ghost" onclick="window.location.href='https://arthoo.vercel.app/artho-v3.apk'">Download v2 (With Ads)</button>
+            </div>
           </article>
 
           <!-- Main website -->
